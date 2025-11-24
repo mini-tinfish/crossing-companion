@@ -1,0 +1,425 @@
+/* ---------- Global Layout ---------- */
+header, section, footer, aside, nav, main, article, figure {
+  display: block;
+}
+
+body, h1, h2, p, ul {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+#wrapper {
+  width: 1000px;
+  margin: 0 auto;
+  background-color: #FFF7EC;
+}
+
+/*Header*/
+header {
+  background-color: #DCA582;
+  text-align: center;
+  padding: 20px;
+  line-height: 0;
+  height: auto;
+}
+
+#logo {
+  width: 440px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/*Sidebar Navigation*/
+nav {
+   position: sticky;
+   top: 0;
+  float: left;
+  width: 230px;
+  background-color: #ECE9D2;
+  text-align: center;
+  padding: 20px 0;
+  min-height: 600px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 15px;
+}
+
+nav a {
+  display: block;
+  margin: 10px 15px;
+  padding: 10px;
+  background-color: #E0D5B9;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #DCA582;
+  color: #FFF;
+}
+
+nav a.active {
+  background-color: #DCA582;
+  color: #FFF;
+}
+
+/*Main Content*/
+main {
+  float: left;
+  width: 740px;
+  background-color: #FFF;
+  border-left: 3px solid #DCCEB2;
+  padding: 30px 40px;
+  box-sizing: border-box;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #292929;
+  line-height: 1.7;
+}
+
+main h1 {
+  font-size: 26pt;
+  font-weight: 800;
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+main h2 {
+  font-size: 18pt;
+  font-weight: 700;
+  color: #000;
+  margin-top: 30px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #E0D5B9;
+  padding-bottom: 4px;
+}
+
+main h3 {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #2C6E49;
+  margin-top: 25px;
+  margin-bottom: 4px;
+}
+
+main p {
+  font-size: 12.5pt;
+  color: #2C2C2C;
+  margin-bottom: 14px;
+}
+
+main ul {
+  list-style-type: disc;
+  margin-left: 30px;
+  margin-top: 2px;
+  margin-bottom: 10px;
+}
+
+main li {
+  margin-bottom: 6px;
+}
+
+main img {
+  width: 100%;
+  max-width: 680px;
+  border-radius: 8px;
+  display: block;
+  margin: 10px auto 16px auto;
+}
+
+/*Footer*/
+footer {
+  clear: both;
+  background-color: #2C6E49;
+  color: #FFF;
+  text-align: center;
+  padding: 10px;
+  font-size: 10pt;
+}
+
+/*Homepage*/
+.intro h1 {
+  font-size: 22pt;
+  font-weight: 800;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+.intro p {
+  font-size: 12.5pt;
+  color: #2C2C2C;
+  margin-top: 4px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.feature-section {
+  margin-bottom: 40px;
+}
+
+.feature-img {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 6px;
+  display: block;
+  margin: 15px auto;
+}
+
+.highlight {
+  background-color: #F8F8F8;
+  border: 1.5px solid #E0D5B9;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-top: 15px;
+  line-height: 1.4;
+}
+
+.event-gallery {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.event-gallery img {
+  width: 48%;
+  border-radius: 8px;
+  margin: 4px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+
+/*Seasons & Events*/
+.months {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.months a {
+  color: #2C6E49;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 6px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.months a:hover {
+  color: #DCA582;
+  border-bottom: 2px solid #DCA582;
+}
+
+.event-details {
+  background-color: #F6F6F6;
+  border: 2px solid #E0D5B9;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-top: 10px;
+}
+
+.event-details h3 {
+  margin-top: 0;
+}
+
+
+/*Villager Reference*/
+.villager-card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #8FBF8E;
+  border: 3px solid #E0D5B9;
+  border-radius: 6px;
+  padding: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.villager-info {
+  width: 60%;
+  color: #1E2326;
+}
+
+.villager-info h2 {
+  margin-top: 0;
+  font-size: 16pt;
+}
+
+.villager-img {
+  width: 35%;
+  text-align: right;
+}
+
+.villager-img img {
+  width: 140px;
+  border-radius: 10px;
+}
+
+
+/*DIY & Collectibles*/
+.section-links {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.section-links a {
+  text-decoration: none;
+  color: #1E2326;
+  margin: 0 6px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.section-links a:hover {
+  color: #DCA582;
+  border-bottom: 2px solid #DCA582;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  border: 2px solid #E0D5B9;
+}
+
+th, td {
+  border: 1px solid #CCC;
+  padding: 10px;
+  text-align: left;
+}
+
+
+/*Tools & Checklists*/
+.checklist-section {
+  margin-top: 40px;
+}
+
+.checklist-section ul {
+  list-style-type: square;
+  margin-left: 20px;
+  line-height: 1.6;
+}
+
+
+/*Design & Inspiration */
+.style-links {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.gallery img {
+  margin: 8px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 6px;
+  border: 2px solid #E0D5B9;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ---------- Accessibility & About Pages ---------- */
+.highlight {
+  background-color: #ECE9D2;
+  padding: 15px;
+  border-left: 5px solid #DCA582;
+  border-radius: 6px;
+}
+
+.credits {
+  background-color: #F6F6F6;
+  border-radius: 6px;
+  border: 2px solid #E0D5B9;
+  padding: 15px 20px;
+}
+
+
+/* for tablets and smaller screens */
+@media screen and (max-width: 1024px) {
+  #wrapper {
+    width: 95%;
+  }
+
+  nav {
+    width: 25%;
+  }
+
+  main {
+    width: 70%;
+    padding: 20px;
+  }
+
+  #logo {
+    width: 320px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav, main {
+    float: none;
+    width: 100%;
+    border: none;
+  }
+
+  nav {
+    position: static;  
+    top: auto;     
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+    min-height: auto;
+  }
+
+  nav a {
+    
+    margin: 6px;
+    padding: 8px 12px;
+    border-radius: 20px;
+  }
+
+  #wrapper {
+    width: 100%;
+  }
+
+  header {
+    padding: 12px;
+  }
+
+  #logo {
+    width: 250px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  footer {
+    font-size: 9pt;
+    padding: 8px;
+  }
+
+  .event-gallery img,
+  .gallery img {
+    width: 90%;
+    margin: 8px auto;
+    display: block;
+  }
+}
